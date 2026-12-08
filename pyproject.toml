@@ -10,6 +10,7 @@ dependencies = [
     "numpy",
     "pandas",
     "plotly",
+    "py7zr",
     "pyarrow",
     "scikit-learn",
     "torch",
